@@ -142,19 +142,18 @@
   }
   .nav-phone:hover { background: rgba(255,225,53,0.1); border-color: var(--yellow); }
   .nav-cta {
-    background: linear-gradient(135deg, var(--cyan), var(--cyan-dark));
-    color: white;
+    background: var(--yellow);
+    color: var(--navy);
     font-family: 'Montserrat', sans-serif;
     font-size: 0.82rem;
     font-weight: 800;
     padding: 10px 20px;
-    border-radius: 25px;
+    border-radius: 6px;
     text-decoration: none;
-    box-shadow: 0 4px 16px rgba(0,174,239,0.45);
     transition: all 0.2s;
     white-space: nowrap;
   }
-  .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 22px rgba(0,174,239,0.55); }
+  .nav-cta:hover { background: #ffd400; }
 
   /* ===== SERVICE SUB-BAR ===== */
   .service-bar {
@@ -372,21 +371,13 @@
   .hero-trust-row {
     display: flex;
     justify-content: center;
-    gap: 14px;
+    gap: 8px 28px;
     margin-bottom: 38px;
     flex-wrap: wrap;
   }
   .trust-pill {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    background: rgba(255,255,255,0.1);
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(255,255,255,0.18);
-    color: white;
-    padding: 8px 16px;
-    border-radius: 30px;
-    font-size: 0.82rem;
+    color: rgba(255,255,255,0.85);
+    font-size: 0.92rem;
     font-weight: 700;
   }
   .pill-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); flex-shrink: 0; }
@@ -398,15 +389,14 @@
     flex-wrap: wrap;
   }
   .btn-primary {
-    background: linear-gradient(135deg, var(--cyan), var(--cyan-dark));
-    color: white;
+    background: var(--yellow);
+    color: var(--navy);
     font-family: 'Montserrat', sans-serif;
     font-weight: 800;
     font-size: 1rem;
     padding: 15px 34px;
-    border-radius: 50px;
+    border-radius: 6px;
     text-decoration: none;
-    box-shadow: 0 6px 24px rgba(0,174,239,0.5);
     transition: all 0.3s;
     display: inline-flex;
     align-items: center;
@@ -414,7 +404,7 @@
     border: none;
     cursor: pointer;
   }
-  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(0,174,239,0.6); }
+  .btn-primary:hover { background: #ffd400; }
   .btn-secondary {
     background: transparent;
     color: white;
@@ -422,7 +412,7 @@
     font-weight: 800;
     font-size: 1rem;
     padding: 15px 34px;
-    border-radius: 50px;
+    border-radius: 6px;
     text-decoration: none;
     border: 2px solid rgba(255,255,255,0.45);
     transition: all 0.3s;
@@ -430,12 +420,12 @@
     align-items: center;
     gap: 8px;
   }
-  .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: white; transform: translateY(-3px); }
+  .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: white; }
   .btn-green {
-    background: linear-gradient(135deg, var(--green), var(--green-dark)) !important;
-    box-shadow: 0 6px 24px rgba(77,181,32,0.45) !important;
+    background: var(--yellow) !important;
+    color: var(--navy) !important;
   }
-  .btn-green:hover { box-shadow: 0 10px 32px rgba(77,181,32,0.55) !important; }
+  .btn-green:hover { background: #ffd400 !important; }
 
   /* ===== SERVICES ===== */
   .section { padding: 90px 40px; }
@@ -609,13 +599,12 @@
   .quote-callout .btn-white {
     background: white; color: var(--cyan-dark);
     font-family: 'Montserrat', sans-serif; font-weight: 800;
-    font-size: 1rem; padding: 14px 32px; border-radius: 50px;
-    text-decoration: none; box-shadow: 0 6px 22px rgba(0,0,0,0.18);
-    transition: all 0.3s; display: inline-flex; align-items: center; gap: 8px;
+    font-size: 1rem; padding: 14px 32px; border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.2s; display: inline-flex; align-items: center; gap: 8px;
   }
   .quote-callout .btn-white:hover {
-    background: var(--yellow); color: var(--navy);
-    transform: translateY(-3px);
+    background: #ffd400; color: var(--navy);
   }
 
   /* ===== REVIEWS ===== */
@@ -780,12 +769,12 @@
     display: flex; align-items: center; gap: 9px;
     color: white; font-family: 'Montserrat', sans-serif;
     font-weight: 800; font-size: 0.85rem; padding: 13px 20px;
-    border-radius: 50px; text-decoration: none; transition: all 0.3s;
-    white-space: nowrap; box-shadow: 0 6px 22px rgba(0,0,0,0.25);
+    border-radius: 6px; text-decoration: none; transition: background 0.2s;
+    white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,0.2);
   }
-  .fb-cyan { background: linear-gradient(135deg, var(--cyan), var(--cyan-dark)); box-shadow: 0 6px 22px rgba(0,174,239,0.5); }
-  .fb-green { background: linear-gradient(135deg, var(--green), var(--green-dark)); box-shadow: 0 6px 22px rgba(77,181,32,0.5); }
-  .floating-btn:hover { transform: translateY(-3px); }
+  .fb-cyan { background: var(--cyan); }
+  .fb-green { background: var(--yellow); color: var(--navy); }
+  .floating-btn:hover { background: #ffd400; }
 
   /* ===== RESPONSIVE ===== */
   @media (max-width: 900px) {
@@ -847,8 +836,8 @@
     .nav-brand-name { font-size: 0.78rem; }
     .nav-right { gap: 6px; }
     .hero-badge { font-size: 0.7rem; padding: 6px 14px; }
-    .hero-trust-row { gap: 8px; }
-    .trust-pill { font-size: 0.75rem; padding: 6px 12px; }
+    .hero-trust-row { gap: 6px 18px; }
+    .trust-pill { font-size: 0.8rem; }
     .hero-cta-group { flex-direction: column; align-items: center; gap: 10px; margin-top: 20px; }
     .btn-primary, .btn-secondary { width: 100%; max-width: 300px; justify-content: center; font-size: 0.9rem; padding: 14px 24px; }
     .section, .how-section, .reviews-section, .area-section, .contact-section { padding: 50px 16px; }
@@ -1185,9 +1174,9 @@
 
 <!-- SERVICE SUB-BAR -->
 <div class="service-bar" role="navigation" aria-label="Services navigation">
-  <a href="#services" class="svc-link"><div class="svc-dot dot-cyan"></div> Residential Cleaning</a>
-  <a href="#services" class="svc-link"><div class="svc-dot dot-green"></div> Commercial &amp; Janitorial</a>
-  <a href="#services" class="svc-link"><div class="svc-dot dot-yellow"></div> Disinfectant Misting</a>
+  <a href="#services" class="svc-link">Residential Cleaning</a>
+  <a href="#services" class="svc-link">Commercial &amp; Janitorial</a>
+  <a href="#services" class="svc-link">Disinfectant Misting</a>
 </div>
 
 <!-- HERO -->
@@ -1280,11 +1269,6 @@
   </div>
 
   <div class="hero-content">
-    <span class="hero-badge">
-      <span class="hero-badge-star">★</span>
-      Tampa Bay's Award-Winning Cleaning Team
-      <span class="hero-badge-star">★</span>
-    </span>
 
     <h1>
       Tampa Bay's Most Trusted<br>
@@ -1297,10 +1281,10 @@
     </p>
 
     <div class="hero-trust-row" role="list" aria-label="Trust indicators">
-      <div class="trust-pill" role="listitem"><span class="pill-dot" aria-hidden="true"></span> Fully Licensed &amp; Insured</div>
-      <div class="trust-pill" role="listitem"><span class="pill-dot" aria-hidden="true"></span> Background-Checked Staff</div>
-      <div class="trust-pill" role="listitem"><span class="pill-dot" aria-hidden="true"></span> Satisfaction Guaranteed</div>
-      <div class="trust-pill" role="listitem"><span class="pill-dot" aria-hidden="true"></span> ⭐ 4.9 · 137 Google Reviews</div>
+      <div class="trust-pill" role="listitem">Fully Licensed &amp; Insured</div>
+      <div class="trust-pill" role="listitem">Background-Checked Staff</div>
+      <div class="trust-pill" role="listitem">Satisfaction Guaranteed</div>
+      <div class="trust-pill" role="listitem">4.9 Stars from 137 Google Reviews</div>
     </div>
 
     <div class="hero-cta-group">
